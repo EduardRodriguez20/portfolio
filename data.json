@@ -1,0 +1,65 @@
+{
+  "profile": {
+    "name": "Eduard Rodríguez Holguin",
+    "role": "Desarrollador Full-Stack | Líder de proyectos",
+    "about": "Desarrollador con enfoque Full-Stack y experiencia en liderazgo técnico. Especializado en el ecosistema Python/Django y TypeScript/Vue.js. Me apasiona diseñar arquitecturas escalables, automatizar procesos complejos y transformar requerimientos de negocio en soluciones de alto impacto.",
+    "email": "edanrh.dev@gmail.com",
+    "phone": "+57 313 367 8098",
+    "github": "https://github.com/EduardRodriguez20",
+    "linkedin": "https://linkedin.com/in/edan-rh"
+  },
+  "achievements": [
+    {
+      "title": "Módulo Analítico de Datos en Tiempo Real",
+      "tech": ["Django ORM", "Redis", "Schemas JSON"],
+      "description": "Desarrollo de un backend analítico que expone datos consolidados mediante queries JSON, heredando la seguridad del sistema principal.",
+      "impact": "Reducción del tiempo de actualización de datos de 10 minutos a consultas instantáneas."
+    },
+    {
+      "title": "Sistema de Firmas Electrónicas Integrado",
+      "tech": ["Django", "SHA-256", "Monday CRM"],
+      "description": "Desarrollo desde cero del procesamiento backend para firmas electrónicas con enlaces seguros y trazabilidad por correo.",
+      "impact": "Eliminó la dependencia de un proveedor inestable, permitiendo crear procesos de firma en solo 2 minutos."
+    },
+    {
+      "title": "Automatización de Contratos Corporativos",
+      "tech": ["Python", "docxtpl"],
+      "description": "Implementación de un sistema de generación automática de documentos legales basados en plantillas dinámicas.",
+      "impact": "Optimización del tiempo de generación, pasando de 2 horas a tan solo 5 minutos por lote."
+    },
+    {
+      "title": "Motor de Distribución Económica Dinámica",
+      "tech": ["Python", "Procesamiento de Datos"],
+      "description": "Módulo que procesa bases de datos en Excel para calcular y distribuir activos (certificados de carbono) entre propietarios.",
+      "impact": "Automatizó un proceso manual de varias horas, reduciendo el cálculo a cuestión de segundos."
+    },
+    {
+      "title": "Automatización de Captación de Leads",
+      "tech": ["n8n", "Apollo.io API"],
+      "description": "Pipeline de integración para la búsqueda inteligente y extracción de información de prospectos empresariales.",
+      "impact": "Reducción del tiempo de búsqueda e investigación por empresa de 30 minutos a 1 minuto."
+    }
+  ],
+  "events": [
+    {
+      "title": "Hackathon COL 5.0 - Análisis de Datos",
+      "role": "Desarrollador / Analista",
+      "description": "Reto intensivo de 2 días analizando datos del sistema gubernamental SECOP II para identificar posibles fraudes y sobrecostos en la contratación pública.",
+      "impact": "Clasificación en el top 21 de los equipos participantes, demostrando alta capacidad analítica, resolución de problemas bajo presión y trabajo en equipo."
+    }
+  ],
+  "education": [
+    {
+      "title": "Ingeniería de Sistemas",
+      "institution": "Universidad Nacional Abierta y a Distancia (UNAD)",
+      "date": "Actualidad",
+      "details": "Investigador activo en el Semillero 'Heliconia-Soft'."
+    },
+    {
+      "title": "Técnico Laboral en Programación de Software",
+      "institution": "Campuslands",
+      "date": "Jun 2023 - Abr 2024",
+      "details": "Programa intensivo de 1.800 horas de inmersión técnica."
+    }
+  ]
+}
